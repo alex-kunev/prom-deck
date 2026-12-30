@@ -4,6 +4,8 @@ A small observability project that runs a Docker Compose stack (Prometheus, node
 
 **[View the live dashboard on Grafana Cloud](https://akkunev.grafana.net/public-dashboards/128908cdc8b04d7caa964c8dc4f33479)** (no sign-in needed). It shows new data only while the stack is running.
 
+[![PromWatch overview dashboard in Grafana Cloud](docs/dashboard.png)](https://akkunev.grafana.net/public-dashboards/128908cdc8b04d7caa964c8dc4f33479)
+
 ## Overview
 
 | Service | Port | What it does |
@@ -46,6 +48,7 @@ Then open:
 
 - **Local Grafana:** add a Prometheus data source with the URL `http://prometheus:9090`. The data is kept in a Docker volume, so dashboards survive a restart.
 - **Grafana Cloud:** metrics sent from this stack carry the label `source="mac-local"`, for example `up{source="mac-local"}`. Change it under `external_labels` in `prometheus/prometheus.yml`.
+- **Dashboards:** import a file from `grafana/dashboards/` in Grafana under **Dashboards > New > Import**. Use `promwatch-overview.json` for normal use. Use `promwatch-overview-public.json` for a public link, because public dashboards don't support variables. It expects the data source ID `grafanacloud-prom`. Both files share a dashboard ID, so importing one replaces the other.
 - **Websites to probe:** edit the targets of the `blackbox` job in `prometheus/prometheus.yml`. `probe_success` is 1 when a site responds correctly.
 - **Apply configuration changes:** `docker compose restart prometheus`
 - **Stop the stack:** `docker compose down`
