@@ -1,10 +1,10 @@
 {
   "id": null,
   "uid": "promwatch-overview",
-  "title": "PromWatch overview",
-  "description": "Websites, Docker host, containers and monitoring health for the PromWatch stack.",
+  "title": "PromDeck overview",
+  "description": "Websites, Docker host, containers and monitoring health for the PromDeck stack.",
   "tags": [
-    "promwatch",
+    "promdeck",
     "prometheus"
   ],
   "schemaVersion": 41,
