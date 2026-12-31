@@ -4,7 +4,7 @@ A small observability project that runs a Docker Compose stack (Prometheus, node
 
 **[View the live dashboard on Grafana Cloud](https://akkunev.grafana.net/public-dashboards/128908cdc8b04d7caa964c8dc4f33479)** (no sign-in needed). It shows new data only while the stack is running.
 
-[![PromDeck overview dashboard in Grafana Cloud](docs/dashboard.png)](https://akkunev.grafana.net/public-dashboards/128908cdc8b04d7caa964c8dc4f33479)
+[![PromDeck overview dashboard in Grafana Cloud](docs/dashboard.png)](https://akkunev.grafana.net/public-dashboards/b01cbded3458464f97d4535c30031637)
 
 ## Overview
 
